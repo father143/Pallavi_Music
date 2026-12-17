@@ -8,9 +8,9 @@ from pyrogram.types import CallbackQuery, InlineKeyboardButton, InlineKeyboardMa
 
 import config
 from config import BANNED_USERS, OWNER_ID
-from SIMPLE_MUSIC import LOGGER, app
-from SIMPLE_MUSIC.utils.database import get_authuser_names
-from SIMPLE_MUSIC.utils.stream.autoplay import (
+from AYESHA import LOGGER, app
+from AYESHA.utils.database import get_authuser_names
+from AYESHA.utils.stream.autoplay import (
     is_autoplay_enabled,
     set_autoplay_enabled,
 )
