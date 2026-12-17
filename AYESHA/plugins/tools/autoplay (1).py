@@ -6,10 +6,10 @@ from pyrogram.types import CallbackQuery, InlineKeyboardButton, InlineKeyboardMa
 
 import config
 from config import BANNED_USERS
-from SIMPLE_MUSIC import LOGGER, app
-from SIMPLE_MUSIC.misc import db
-from SIMPLE_MUSIC.utils.database import is_active_chat
-from SIMPLE_MUSIC.utils.stream.autoplay import (
+from AYESHA import LOGGER, app
+from AYESHA.misc import db
+from AYESHA.utils.database import is_active_chat
+from AYESHA.utils.stream.autoplay import (
     is_autoplay_enabled,
     set_autoplay_enabled,
     try_autoplay,
