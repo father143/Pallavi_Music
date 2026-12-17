@@ -9,11 +9,11 @@ import time
 from pyrogram.types import InlineKeyboardMarkup
 
 import config
-from SIMPLE_MUSIC import LOGGER, YouTube, app
-from SIMPLE_MUSIC.misc import db
-from SIMPLE_MUSIC.utils.database import get_lang
-from SIMPLE_MUSIC.utils.formatters import seconds_to_min
-from SIMPLE_MUSIC.utils.stream.queue import put_queue
+from AYESHA import LOGGER, YouTube, app
+from AYESHA.misc import db
+from AYESHA.utils.database import get_lang
+from AYESHA.utils.formatters import seconds_to_min
+from AYESHA.utils.stream.queue import put_queue
 from strings import get_string
 
 _ID_RE = re.compile(r"^[A-Za-z0-9_-]{11}$")
